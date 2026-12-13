@@ -114,3 +114,15 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .home .item p a{font-weight:500}
 .home .stop .what a{color:inherit}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Light hero: white ground, pattern and accents in blue */
+.home .hero{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
+.home .hero .pat{opacity:.16}
+.home .hero .who{color:var(--mute);opacity:1}
+.home .hero h1{color:var(--ink)}
+.home .hero .lede b{color:var(--ink)}
+.home .hero .row a{color:var(--maj);border-color:color-mix(in srgb,var(--maj) 35%,transparent)}
+.home .hero .row a:hover{background:var(--soft)}
+.home .hero .row a.pri{background:var(--maj);color:#fff;border-color:var(--maj)}
+.home .hero .mail{color:var(--mute);opacity:1}
+.home .arch{box-shadow:0 12px 30px rgba(39,35,127,.18)}

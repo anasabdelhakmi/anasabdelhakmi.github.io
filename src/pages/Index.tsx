@@ -47,7 +47,7 @@ const Index = () => {
         <svg className="pat" aria-hidden="true">
           <defs>
             <pattern id="zellige" width="112" height="112" patternUnits="userSpaceOnUse">
-              <g fill="none" stroke="#fff" strokeWidth="1.2">
+              <g fill="none" stroke="#27237f" strokeWidth="1.2">
                 <g transform="translate(56 56)">
                   <rect x="-26" y="-26" width="52" height="52" />
                   <rect x="-26" y="-26" width="52" height="52" transform="rotate(45)" />

@@ -126,3 +126,6 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .home .hero .row a.pri{background:var(--maj);color:#fff;border-color:var(--maj)}
 .home .hero .mail{color:var(--mute);opacity:1}
 .home .arch{box-shadow:0 12px 30px rgba(39,35,127,.18)}
+
+/* Portrait: plain arch, no gold frame */
+.home .arch{border:0;box-shadow:0 10px 28px rgba(39,35,127,.14)}

@@ -46,15 +46,8 @@ const Index = () => {
       <header className="hero" id="top">
         <svg className="pat" aria-hidden="true">
           <defs>
-            <pattern id="zellige" width="112" height="112" patternUnits="userSpaceOnUse">
-              <g fill="none" stroke="#27237f" strokeWidth="1.2">
-                <g transform="translate(56 56)">
-                  <rect x="-26" y="-26" width="52" height="52" />
-                  <rect x="-26" y="-26" width="52" height="52" transform="rotate(45)" />
-                  <rect x="-13" y="-13" width="26" height="26" transform="rotate(22.5)" />
-                </g>
-                <path d="M56 19.2V0M56 92.8V112M19.2 56H0M92.8 56H112M30 30L0 0M82 30L112 0M30 82L0 112M82 82L112 112" />
-              </g>
+            <pattern id="zellige" width="150" height="150" patternUnits="userSpaceOnUse">
+              <path fill="none" stroke="#27237f" strokeWidth="1.1" strokeLinejoin="round" d="M109.00 75.00L99.52 79.88L106.41 88.01L95.79 88.89L99.04 99.04L88.89 95.79L88.01 106.41L79.88 99.52L75.00 109.00L70.12 99.52L61.99 106.41L61.11 95.79L50.96 99.04L54.21 88.89L43.59 88.01L50.48 79.88L41.00 75.00L50.48 70.12L43.59 61.99L54.21 61.11L50.96 50.96L61.11 54.21L61.99 43.59L70.12 50.48L75.00 41.00L79.88 50.48L88.01 43.59L88.89 54.21L99.04 50.96L95.79 61.11L106.41 61.99L99.52 70.12ZM87.93 80.36L81.36 81.36L80.36 87.93L75.00 84.00L69.64 87.93L68.64 81.36L62.07 80.36L66.00 75.00L62.07 69.64L68.64 68.64L69.64 62.07L75.00 66.00L80.36 62.07L81.36 68.64L87.93 69.64L84.00 75.00ZM109.00 75.00L127.96 85.53L106.41 88.01M106.41 88.01L119.90 105.00L99.04 99.04M99.04 99.04L105.00 119.90L88.01 106.41M88.01 106.41L85.53 127.96L75.00 109.00M75.00 109.00L64.47 127.96L61.99 106.41M61.99 106.41L45.00 119.90L50.96 99.04M50.96 99.04L30.10 105.00L43.59 88.01M43.59 88.01L22.04 85.53L41.00 75.00M41.00 75.00L22.04 64.47L43.59 61.99M43.59 61.99L30.10 45.00L50.96 50.96M50.96 50.96L45.00 30.10L61.99 43.59M61.99 43.59L64.47 22.04L75.00 41.00M75.00 41.00L85.53 22.04L88.01 43.59M88.01 43.59L105.00 30.10L99.04 50.96M99.04 50.96L119.90 45.00L106.41 61.99M106.41 61.99L127.96 64.47L109.00 75.00M30.00 0.00L15.71 6.51L21.21 21.21L6.51 15.71L0.00 30.00L-6.51 15.71L-21.21 21.21L-15.71 6.51L-30.00 0.00L-15.71 -6.51L-21.21 -21.21L-6.51 -15.71L-0.00 -30.00L6.51 -15.71L21.21 -21.21L15.71 -6.51ZM180.00 0.00L165.71 6.51L171.21 21.21L156.51 15.71L150.00 30.00L143.49 15.71L128.79 21.21L134.29 6.51L120.00 0.00L134.29 -6.51L128.79 -21.21L143.49 -15.71L150.00 -30.00L156.51 -15.71L171.21 -21.21L165.71 -6.51ZM30.00 150.00L15.71 156.51L21.21 171.21L6.51 165.71L0.00 180.00L-6.51 165.71L-21.21 171.21L-15.71 156.51L-30.00 150.00L-15.71 143.49L-21.21 128.79L-6.51 134.29L-0.00 120.00L6.51 134.29L21.21 128.79L15.71 143.49ZM180.00 150.00L165.71 156.51L171.21 171.21L156.51 165.71L150.00 180.00L143.49 165.71L128.79 171.21L134.29 156.51L120.00 150.00L134.29 143.49L128.79 128.79L143.49 134.29L150.00 120.00L156.51 134.29L171.21 128.79L165.71 143.49ZM119.90 105.00L120.00 150.00M105.00 119.90L150.00 120.00M45.00 119.90L-0.00 120.00M30.10 105.00L30.00 150.00M30.10 45.00L30.00 -0.00M45.00 30.10L-0.00 30.00M105.00 30.10L150.00 30.00M119.90 45.00L120.00 -0.00M127.96 64.47L150.00 75.00L127.96 85.53M85.53 127.96L75.00 150.00L64.47 127.96M22.04 85.53L0.00 75.00L22.04 64.47M64.47 22.04L75.00 0.00L85.53 22.04" />
             </pattern>
           </defs>
           <rect width="100%" height="100%" fill="url(#zellige)" />
@@ -88,7 +81,7 @@ const Index = () => {
         <div className="wrap">
           <div className="stops">
             <div className="stop done">
-              <div className="pl">Morocco</div>
+              <div className="pl">UM6P, Morocco</div>
               <div className="deg">BSc and MSc</div>
               <div className="what">
                 Industrial Engineering,{" "}
@@ -96,7 +89,7 @@ const Index = () => {
               </div>
             </div>
             <div className="stop done">
-              <div className="pl">Singapore</div>
+              <div className="pl">NUS, Singapore</div>
               <div className="deg">PhD</div>
               <div className="what">
                 Operations Research,{" "}
@@ -107,7 +100,7 @@ const Index = () => {
             </div>
             <div className="stop">
               <div className="pl">
-                Pittsburgh<span className="now">Now</span>
+                CMU, Pittsburgh<span className="now">Now</span>
               </div>
               <div className="deg">Postdoc, since November 2026</div>
               <div className="what">

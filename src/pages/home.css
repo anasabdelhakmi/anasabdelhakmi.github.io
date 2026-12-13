@@ -117,7 +117,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 
 /* Light hero: white ground, pattern and accents in blue */
 .home .hero{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
-.home .hero .pat{opacity:.16}
+.home .hero .pat{opacity:.18}
 .home .hero .who{color:var(--mute);opacity:1}
 .home .hero h1{color:var(--ink)}
 .home .hero .lede b{color:var(--ink)}

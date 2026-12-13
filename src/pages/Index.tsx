@@ -127,7 +127,7 @@ const Index = () => {
                 </p>
                 <br></br>
                 <p className="text-foreground leading-relaxed">
-                  I did my PhD in Operations Research at <a href="https://iora.nus.edu.sg" className="text-primary hover:underline">the Institute of Operations Research &amp; Analytics (IORA)</a> at the National University of Singapore, with Prof. Andrew Lim and Prof. <a href="https://www.jussikeppo.com" className="text-primary hover:underline">Jussi Keppo</a>. Before that, I earned a BSc and MSc in Industrial Engineering from <a href="https://um6p.ma" className="text-primary hover:underline">Mohammed VI Polytechnic University (UM6P)</a>.
+                  I did my PhD in Operations Research at <a href="https://iora.nus.edu.sg" className="text-primary hover:underline">the Institute of Operations Research &amp; Analytics (IORA)</a> at the National University of Singapore, with Prof. <a href="https://www.andreaslimoncello.net" className="text-primary hover:underline">Andrew Lim</a> and Prof. <a href="https://www.jussikeppo.com" className="text-primary hover:underline">Jussi Keppo</a>. Before that, I earned a BSc and MSc in Industrial Engineering from <a href="https://um6p.ma" className="text-primary hover:underline">Mohammed VI Polytechnic University (UM6P)</a>.
                 </p>
               </div>
             </div>

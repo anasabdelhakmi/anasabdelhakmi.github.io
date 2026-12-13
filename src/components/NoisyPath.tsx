@@ -45,7 +45,7 @@ const NoisyPath = () => {
       const dots = idx
         .map((i) => `<circle cx="${X(i).toFixed(1)}" cy="${Y(obs[i]).toFixed(1)}" r="3" fill="#f3b62c" fill-opacity=".85"/>`)
         .join("");
-      svg.innerHTML = `<path d="${d}" fill="none" stroke="#27237f" stroke-opacity=".35" stroke-width="2"/>${dots}`;
+      svg.innerHTML = `<path d="${d}" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/>${dots}`;
     };
 
     const ro = new ResizeObserver(draw);

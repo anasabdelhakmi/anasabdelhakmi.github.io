@@ -117,7 +117,7 @@ const Index = () => {
         <div className="wrap">
           <div className="sh">
             <h2>Research</h2>
-            <p>I study how investors, firms and hospitals can use data, expert views and models to make decisions over time, even when the model may be wrong.</p>
+            <p>I study how investors, firms and hospitals can use data, expert judgment, and AI predictions to make reliable decisions over time, especially when the underlying models are misspecified.</p>
           </div>
           <div className="themes">
             {themes.map((t, i) => (

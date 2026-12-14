@@ -12,16 +12,16 @@ const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
 
 const themes = [
   {
-    title: "Views about the future",
-    text: "Models fit to past data can forecast poorly. How forward-looking views and forecasts can improve predictions and decisions.",
+    title: "Using views about the future",
+    text: "Models fit to past data can forecast poorly when the future differs from the past. My work shows how investors can build expert views and forecasts about the future into dynamic models, and finds that a view's value depends on how it relates to returns, not only on how accurate it is.",
   },
   {
     title: "When worst-case isn't robust",
-    text: "Does solving for the worst case make decisions reliable? Not always. In the secretary problem, we show the worst-case policy is the 1/e rule itself, yet it remains highly sensitive to misspecification. In hiring, procurement or sales, robustness instead comes from how the search process is designed.",
+    text: "Does optimizing for the worst case make decisions reliable? Not always. In the secretary problem, where a decision-maker reviews candidates one at a time, my work shows that the classical 1/e rule is also optimal against the worst case, yet remains highly sensitive to errors in the model. Robustness depends instead on how the search is designed, for example by allowing a return to an earlier candidate.",
   },
   {
-    title: "Decisions in healthcare",
-    text: "AI tools, including LLMs, now give clinicians predictions they cannot fully trust. I study how to combine these predictions with clinical judgment in decisions made over time, and how gathering the right information can make those decisions reliable.",
+    title: "Trusting AI in healthcare decisions",
+    text: "AI tools, including language models, now give clinicians predictions they cannot fully trust. At CMU, I study how to combine these predictions with clinical judgment in decisions made over time, such as when to rely on the AI, when a clinician should review its output, and when gathering more information is worth the cost.",
   },
 ];
 
